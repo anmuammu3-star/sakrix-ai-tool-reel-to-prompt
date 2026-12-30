@@ -40,6 +40,7 @@ Sakrix shares a fresh AI tool every day and runs project-based internships for s
 
 - 🌐 Website: https://www.sakrix.in
 - 📸 Instagram: [@sakrix_tech](https://www.instagram.com/sakrix_tech/)
+- 👨‍💻 Founder portfolio (Vishnuraj K, Founder of Sakrix): https://vishnuraj-portfolio.vercel.app
 
 Follow along for daily AI tools, and check the website if you're a student looking for a project-based internship.
 
